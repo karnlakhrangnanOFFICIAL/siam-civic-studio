@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for upgrading the Script & Storyboard section (#script) and Cue-to-Visual synchronization so every narration beat maps accurately to matching Storyboard descriptions, timestamps, bespoke visuals, and copy-ready Image Prompts.",
+  "updatedAt": "2026-12-08T01:10:37.822068547Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
